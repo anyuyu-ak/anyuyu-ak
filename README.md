@@ -1,4 +1,11 @@
-## Hi there 👋
+## こんにちは　安東祐子です 👋
+
+COACHTECH でプログラム習得し、前職のデザインを活かしてアプリケーション開発したいです。
+
+## 🛠️ 使える技術
+Illustrator
+Photoshop
+Laravel
 
 <!--
 **anyuyu-ak/anyuyu-ak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
